@@ -1,4 +1,4 @@
-# Hi, I'm Wajeeha Urooj 👋
+# Hi, I'm Wajeeha Urooj 
 
 ### Bioinformatics Researcher | Computational Biologist
 
