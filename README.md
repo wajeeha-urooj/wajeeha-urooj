@@ -15,7 +15,7 @@
 
 I am a **Bioinformatics researcher** with a background in **computational biology, biomedical data science, and machine learning**.
 
-I hold a **BS in Bioinformatics** from Hazara University Mansehra and am completing my **MPhil in Bioinformatics**, with my thesis submitted and defense pending.
+I hold a **BS in Bioinformatics** from Hazara University Mansehra and am completing my **MPhil in Bioinformatics.**
 
 My research experience spans **cancer genomics, protein bioinformatics, structural biology, biomedical data analysis, and machine learning**. I am interested in using computational and quantitative approaches to understand complex biological systems and address biomedical research questions.
 
